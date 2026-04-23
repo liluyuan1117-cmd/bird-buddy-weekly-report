@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "skills": {
+    "self-improving-agent": {
+      "version": "3.0.16",
+      "installedAt": 1776905106440
+    },
+    "openclaw-tavily-search-0-1-0": {
+      "version": "1.0.0",
+      "installedAt": 1776905119834
+    },
+    "skill-creator": {
+      "version": "0.1.0",
+      "installedAt": 1776905134210
+    },
+    "skill-vetter": {
+      "version": "1.0.0",
+      "installedAt": 1776906775319
+    },
+    "openclaw-find-skills": {
+      "version": "1.0.0",
+      "installedAt": 1776905168052
+    },
+    "notion": {
+      "version": "1.0.0",
+      "installedAt": 1776906400711
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1776906404998
+    },
+    "summarize-1-0-0": {
+      "version": "1.0.0",
+      "installedAt": 1776906818472
+    },
+    "sag": {
+      "version": "1.0.0",
+      "installedAt": 1776906424125
+    },
+    "apple-reminders": {
+      "version": "1.0.0",
+      "installedAt": 1776906429690
+    },
+    "clawhub-local": {
+      "version": "1.0.0",
+      "installedAt": 1776906568296
+    },
+    "gemini": {
+      "version": "1.0.0",
+      "installedAt": 1776906574195
+    },
+    "gh-issues": {
+      "version": "1.0.0",
+      "installedAt": 1776906581236
+    },
+    "obsidian": {
+      "version": "1.0.0",
+      "installedAt": 1776906592073
+    },
+    "video-frames": {
+      "version": "1.0.0",
+      "installedAt": 1776906600970
+    },
+    "memos-cloud-skill": {
+      "version": "1.0.1",
+      "installedAt": 1776906674144
+    },
+    "elite-longterm-memory": {
+      "version": "1.2.3",
+      "installedAt": 1776906683689
+    },
+    "capability-evolver-1-40-0": {
+      "version": "1.0.0",
+      "installedAt": 1776906801057
+    },
+    "gog": {
+      "version": "1.0.0",
+      "installedAt": 1776906813844
+    },
+    "openclaw-agent-browser": {
+      "version": "1.0.0",
+      "installedAt": 1776906831047
+    }
+  }
+}
